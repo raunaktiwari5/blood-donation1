@@ -27,8 +27,6 @@
             <button class="menu-toggle" id="menuToggle">☰</button>
         </div>
     </header>
-
-    <!-- MODULE 1: Home & Live Statistics -->
     <section id="home" class="hero">
         <div class="container hero-content">
             <span class="badge">24/7 National Emergency Network • Helpline: 104 / 112</span>
@@ -59,8 +57,6 @@
             </div>
         </div>
     </section>
-
-    <!-- MODULE 2: Find a Donor -->
     <section id="find-donor" class="section bg-light">
         <div class="container">
             <div class="section-header">
@@ -88,12 +84,9 @@
             </div>
 
             <div id="donorList" class="card-grid">
-                <!-- Donor cards injected dynamically by JavaScript -->
             </div>
         </div>
     </section>
-
-    <!-- MODULE 3: Register as a Donor -->
     <section id="register-donor" class="section">
         <div class="container">
             <div class="section-header">
@@ -145,8 +138,6 @@
             </form>
         </div>
     </section>
-
-    <!-- MODULE 4: Emergency Blood Request -->
     <section id="emergency-request" class="section bg-light">
         <div class="container">
             <div class="section-header">
@@ -155,7 +146,6 @@
             </div>
 
             <div class="two-col-layout">
-                <!-- Post Request Form -->
                 <form id="emergencyForm" class="form-box">
                     <h3>Raise Urgent Request</h3>
                     <div class="form-group">
@@ -190,19 +180,15 @@
                     </div>
                     <button type="submit" class="btn btn-danger btn-block">Post Emergency Request</button>
                 </form>
-
-                <!-- Active Requests Feed -->
                 <div class="requests-feed">
                     <h3>Live Urgent Requests</h3>
                     <div id="emergencyList">
-                        <!-- Emergency cards injected dynamically -->
+                        
                     </div>
                 </div>
             </div>
         </div>
     </section>
-
-    <!-- MODULE 5: Blood Banks Directory & Eligibility Checker -->
     <section id="blood-banks" class="section">
         <div class="container">
             <div class="section-header">
@@ -211,7 +197,6 @@
             </div>
 
             <div class="two-col-layout">
-                <!-- Eligibility Checker -->
                 <div class="form-box">
                     <h3>Quick Donor Eligibility Checker</h3>
                     <div class="form-group">
@@ -240,8 +225,6 @@
                     <button type="button" class="btn btn-primary btn-block" onclick="checkEligibility()">Check Eligibility</button>
                     <div id="eligibilityResult" class="result-box"></div>
                 </div>
-
-                <!-- Blood Banks Directory -->
                 <div class="banks-directory">
                     <h3>Major Blood Banks in India</h3>
                     <div class="bank-item">
@@ -268,8 +251,6 @@
             </div>
         </div>
     </section>
-
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <p>&copy; 2026 Blood Connect India. Built for public welfare and emergency response.</p>
@@ -277,7 +258,6 @@
         </div>
     </footer>
 
-    <!-- Toast Notification -->
     <div id="toast" class="toast"></div>
 
     <script src="index.js"></script>
