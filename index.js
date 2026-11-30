@@ -9,24 +9,7 @@ let donors = [
 ];
 
 // Initial Emergency Requests Data
-let emergencyRequests = [
-    {
-        patient: "Rajesh Kulkarni",
-        bloodGroup: "O-",
-        hospital: "Ruby Hall Clinic, Pune",
-        units: 2,
-        phone: "9822012345",
-        time: "15 mins ago"
-    },
-    {
-        patient: "Kavita Gupta",
-        bloodGroup: "B+",
-        hospital: "Apollo Hospital, New Delhi",
-        units: 3,
-        phone: "9810098765",
-        time: "40 mins ago"
-    }
-];
+
 
 // Mobile Navigation Toggle
 document.getElementById("menuToggle").addEventListener("click", () => {
