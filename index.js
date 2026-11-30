@@ -2,10 +2,10 @@
 let donors = [
     { name: "Rohan Verma", age: 28, bloodGroup: "O+", city: "New Delhi", phone: "9811223344", status: "Available" },
     { name: "Priya Patel", age: 25, bloodGroup: "A+", city: "Ahmedabad", phone: "9825011223", status: "Available" },
-    { name: "Siddharth Nair", age: 31, bloodGroup: "O-", city: "Bengaluru", phone: "9900112233", status: "Emergency Only" },
+    { name: "Siddharth Nair", age: 31, bloodGroup: "O-", city: "Rajkot", phone: "9900112233", status: "Emergency Only" },
     { name: "Ananya Deshmukh", age: 24, bloodGroup: "B+", city: "Mumbai", phone: "9820445566", status: "Available" },
-    { name: "Vikramaditya Singh", age: 34, bloodGroup: "AB+", city: "Jaipur", phone: "9414055667", status: "Available" },
-    { name: "Meera Krishnan", age: 29, bloodGroup: "B-", city: "Chennai", phone: "9840199887", status: "Available" }
+    { name: "Vikramaditya Singh", age: 34, bloodGroup: "AB+", city: "Surat", phone: "9414055667", status: "Available" },
+    { name: "Meera Krishnan", age: 29, bloodGroup: "B-", city: "Rajkot", phone: "9840199887", status: "Available" }
 ];
 
 // Initial Emergency Requests Data
@@ -13,7 +13,7 @@ let emergencyRequests = [
     {
         patient: "Rajesh Kulkarni",
         bloodGroup: "O-",
-        hospital: "Ruby Hall Clinic, Pune",
+        hospital: "Marengo Asia Hospital,Surat",
         units: 2,
         phone: "9822012345",
         time: "15 mins ago"
